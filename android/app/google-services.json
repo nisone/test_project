@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "154483031845",
+    "project_id": "naija-impact-8171f",
+    "storage_bucket": "naija-impact-8171f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154483031845:android:06181ef48ee84ad05864cc",
+        "android_client_info": {
+          "package_name": "com.naija_impact.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1_NPCKM85IEdfHcHIRrvfJl6wKwZe8DU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154483031845:android:9ca7bf81f86152935864cc",
+        "android_client_info": {
+          "package_name": "com.naijaimpact.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1_NPCKM85IEdfHcHIRrvfJl6wKwZe8DU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

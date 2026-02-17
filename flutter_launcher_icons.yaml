@@ -1,0 +1,21 @@
+flutter_launcher_icons:
+  # iOS: Use a solid 1024x1024 image with NO transparency
+  ios: true
+  image_path_ios: "assets/images/icon_ios.png"
+  remove_alpha_ios: true
+
+  # Android: Use Adaptive Icons for a professional look
+  android: "launcher_icon"
+  # This is the "Legacy" icon for very old phones
+  image_path_android: "assets/images/logo.png" 
+  
+  # The magic happens here:
+  adaptive_icon_background: "#FFFFFF" # Or use "assets/images/background.png"
+  adaptive_icon_foreground: "assets/images/foreground_logo.png" # Logo with transparent padding
+  
+  # If the logo still looks too big, use this to shrink it into the safe zone:
+  adaptive_icon_foreground_inset: 16 
+
+  web:
+    generate: true
+    image_path: "assets/images/logo.png"

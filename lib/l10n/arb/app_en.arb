@@ -1,0 +1,448 @@
+{
+    "@@locale": "en",
+    "counterAppBarTitle": "Counter",
+    "@counterAppBarTitle": {
+        "description": "Text shown in the AppBar of the Counter Page"
+    },
+    "navHome": "Home",
+    "@navHome": {
+        "description": "Label for Home navigation item"
+    },
+    "navMessages": "Messages",
+    "@navMessages": {
+        "description": "Label for Messages navigation item"
+    },
+    "navFunding": "Funding",
+    "@navFunding": {
+        "description": "Label for Funding navigation item"
+    },
+    "navLearn": "Learn",
+    "@navLearn": {
+        "description": "Label for Learn navigation item"
+    },
+    "navServices": "Services",
+    "@navServices": {
+        "description": "Label for Services navigation item"
+    },
+    "appName": "Naija Impact",
+    "@appName": {
+        "description": "Name of the application"
+    },
+    "chatsPageTitle": "Chats Page",
+    "@chatsPageTitle": {
+        "description": "Title for the Chats page"
+    },
+    "backButtonLabel": "back",
+    "@backButtonLabel": {
+        "description": "Label for back buttons"
+    },
+    "menuTitle": "Menu",
+    "@menuTitle": {
+        "description": "Title for the Menu page"
+    },
+    "menuProfileTitle": "My Profile",
+    "@menuProfileTitle": {
+        "description": "Title for Profile menu item"
+    },
+    "menuProfileSubtitle": "View and edit profile",
+    "@menuProfileSubtitle": {
+        "description": "Subtitle for Profile menu item"
+    },
+    "menuWalletTitle": "Wallet",
+    "@menuWalletTitle": {
+        "description": "Title for Wallet menu item"
+    },
+    "menuWalletSubtitle": "Manage funds and transactions",
+    "@menuWalletSubtitle": {
+        "description": "Subtitle for Wallet menu item"
+    },
+    "menuHelpTitle": "Help Center",
+    "@menuHelpTitle": {
+        "description": "Title for Help Center menu item"
+    },
+    "menuHelpSubtitle": "Get in touch with support",
+    "@menuHelpSubtitle": {
+        "description": "Subtitle for Help Center menu item"
+    },
+    "menuNotificationsTitle": "Notifications",
+    "@menuNotificationsTitle": {
+        "description": "Title for Notifications menu item"
+    },
+    "menuNotificationsSubtitle": "Toggle to switch on or off",
+    "@menuNotificationsSubtitle": {
+        "description": "Subtitle for Notifications menu item"
+    },
+    "menuThemeTitle": "Dark and Light mode",
+    "@menuThemeTitle": {
+        "description": "Title for Theme menu item"
+    },
+    "menuThemeSubtitle": "Toggle to switch theme",
+    "@menuThemeSubtitle": {
+        "description": "Subtitle for Theme menu item"
+    },
+    "menuLogout": "Log out",
+    "@menuLogout": {
+        "description": "Label for Log out button"
+    },
+    "menuDeleteApp": "Delete app",
+    "@menuDeleteApp": {
+        "description": "Label for Delete app button"
+    },
+    "confirmationTitle": "Are you sure?",
+    "@confirmationTitle": {
+        "description": "Title for confirmation dialogs"
+    },
+    "cancelButton": "Cancel",
+    "@cancelButton": {
+        "description": "Label for Cancel button"
+    },
+    "logoutError": "Failed to log out: {error}",
+    "@logoutError": {
+        "description": "Error message when logout fails",
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "profileBio": "Entrepreneur & Community Builder 🚀 | Passionate about empowering others through business development and education",
+    "@profileBio": {
+        "description": "User bio text"
+    },
+    "profileEdit": "Edit Profile",
+    "@profileEdit": {
+        "description": "Label for Edit Profile button"
+    },
+    "profileShare": "Share Profile",
+    "@profileShare": {
+        "description": "Label for Share Profile button"
+    },
+    "statsPosts": "Posts",
+    "@statsPosts": {
+        "description": "Label for Posts statistic"
+    },
+    "statsFollowers": "Followers",
+    "@statsFollowers": {
+        "description": "Label for Followers statistic"
+    },
+    "statsFollowing": "Following",
+    "@statsFollowing": {
+        "description": "Label for Following statistic"
+    },
+    "tabMedia": "Media",
+    "@tabMedia": {
+        "description": "Label for Media tab"
+    },
+    "tabLearning": "Learning",
+    "@tabLearning": {
+        "description": "Label for Learning tab"
+    },
+    "tabCampaigns": "Campaigns",
+    "@tabCampaigns": {
+        "description": "Label for Campaigns tab"
+    },
+    "sampleUserName": "Endie Umunna",
+    "@sampleUserName": {
+        "description": "Sample user name"
+    },
+    "sampleUserHandle": "@kinging",
+    "@sampleUserHandle": {
+        "description": "Sample user handle"
+    },
+    "sampleUserRole": "Business Development Coach",
+    "@sampleUserRole": {
+        "description": "Sample user role"
+    },
+    "sampleUserRole2": "Fashion Designer",
+    "@sampleUserRole2": {
+        "description": "Sample user role 2"
+    },
+    "samplePostContent": "Excited to announce our new community skills development program! 🎉 We're partnering with local artisans and business owners to provide FREE training workshops for aspiring entrepreneurs.",
+    "@samplePostContent": {
+        "description": "Sample post content"
+    },
+    "postViews": "{count} Views",
+    "@postViews": {
+        "description": "Post view count",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "fundingPageTitle": "Funding Page",
+    "@fundingPageTitle": {
+        "description": "Title for the Funding page"
+    },
+    "learnPageTitle": "Learn Page",
+    "@learnPageTitle": {
+        "description": "Title for the Learn page"
+    },
+    "searchPageTitle": "Search Page",
+    "@searchPageTitle": {
+        "description": "Title for the Search page"
+    },
+    "servicePageTitle": "Service Page",
+    "@servicePageTitle": {
+        "description": "Title for the Service page"
+    },
+
+    "authLogIn": "Log in",
+    "@authLogIn": {
+        "description": "Log in text/button"
+    },
+    "authSignUp": "Sign up",
+    "@authSignUp": {
+        "description": "Sign up text/button"
+    },
+    "authEmail": "EMAIL",
+    "@authEmail": {
+        "description": "Email label"
+    },
+    "authEmailHint": "Enter your email",
+    "@authEmailHint": {
+        "description": "Email hint text"
+    },
+    "authPassword": "PASSWORD",
+    "@authPassword": {
+        "description": "Password label"
+    },
+    "authPasswordHint": "Enter Password",
+    "@authPasswordHint": {
+        "description": "Password hint text"
+    },
+    "authForgotPassword": "Forgot password",
+    "@authForgotPassword": {
+        "description": "Forgot password link text"
+    },
+    "authForgotPasswordTitle": "Forgot Password",
+    "@authForgotPasswordTitle": {
+        "description": "Forgot password page title"
+    },
+    "authOr": "OR",
+    "@authOr": {
+        "description": "OR separator text"
+    },
+    "authGoogle": "Google",
+    "@authGoogle": {
+        "description": "Google button text"
+    },
+    "authApple": "Apple",
+    "@authApple": {
+        "description": "Apple button text"
+    },
+    "authNoAccount": "Don't have an account? ",
+    "@authNoAccount": {
+        "description": "No account text"
+    },
+    "authHaveAccount": "Already have an account  ",
+    "@authHaveAccount": {
+        "description": "Have account text"
+    },
+    "authSignUpWithGoogle": "Sign up with Google",
+    "@authSignUpWithGoogle": {
+        "description": "Sign up with Google button"
+    },
+    "authSignUpWithApple": "Sign up with Apple",
+    "@authSignUpWithApple": {
+        "description": "Sign up with Apple button"
+    },
+    "authSignUpWithEmail": "Sign up with Email",
+    "@authSignUpWithEmail": {
+        "description": "Sign up with Email button"
+    },
+    "authTermsAgreement": "By signing up, you agree to our ",
+    "@authTermsAgreement": {
+        "description": "Terms agreement text"
+    },
+    "authTerms": "terms",
+    "@authTerms": {
+        "description": "Terms link text"
+    },
+    "authResetPassword": "Reset Password",
+    "@authResetPassword": {
+        "description": "Reset password button"
+    },
+    "authNewPassword": "New Password",
+    "@authNewPassword": {
+        "description": "New password page title"
+    },
+    "authNewPasswordLabel": "NEW PASSWORD",
+    "@authNewPasswordLabel": {
+        "description": "New password label"
+    },
+    "authPasswordHintMinChars": "at least 6 characters",
+    "@authPasswordHintMinChars": {
+        "description": "Password hint for minimum characters"
+    },
+    "authConfirmPassword": "CONFIRM PASSWORD",
+    "@authConfirmPassword": {
+        "description": "Confirm password label"
+    },
+    "authPasswordsMatch": "Passwords match",
+    "@authPasswordsMatch": {
+        "description": "Passwords match text"
+    },
+    "authPasswordsDoNotMatch": "Passwords do not match",
+    "@authPasswordsDoNotMatch": {
+        "description": "Passwords do not match text"
+    },
+    "authConfirm": "Confirm",
+    "@authConfirm": {
+        "description": "Confirm button text"
+    },
+    "authPasswordReset": "Password Reset",
+    "@authPasswordReset": {
+        "description": "Password reset page title"
+    },
+    "authEmailVerification": "Email Verification",
+    "@authEmailVerification": {
+        "description": "Email verification page title"
+    },
+    "authEnterCode": "Enter the code sent to your email",
+    "@authEnterCode": {
+        "description": "Enter code instruction text"
+    },
+    "authNoCodeReceived": "You did not receive a code ",
+    "@authNoCodeReceived": {
+        "description": "No code received text"
+    },
+    "authResend": "Resend",
+    "@authResend": {
+        "description": "Resend button text"
+    },
+    "authWaitSecondsSingular": "Wait {seconds} second",
+    "@authWaitSecondsSingular": {
+        "description": "Wait seconds text (singular)",
+        "placeholders": {
+            "seconds": {
+                "type": "int"
+            }
+        }
+    },
+    "authWaitSecondsPlural": "Wait {seconds} seconds",
+    "@authWaitSecondsPlural": {
+        "description": "Wait seconds text (plural)",
+        "placeholders": {
+            "seconds": {
+                "type": "int"
+            }
+        }
+    },
+    "authWrongEmail": "Wrong email ",
+    "@authWrongEmail": {
+        "description": "Wrong email text"
+    },
+    "authUserDetails": "User Details",
+    "@authUserDetails": {
+        "description": "User details page title"
+    },
+    "authFullName": "FULL NAME",
+    "@authFullName": {
+        "description": "Full name label"
+    },
+    "authFullNameHint": "Enter your name e.g John Doe",
+    "@authFullNameHint": {
+        "description": "Full name hint text"
+    },
+    "authProfession": "PROFESSION",
+    "@authProfession": {
+        "description": "Profession label"
+    },
+    "authProfessionHint": "e.g Fashion designer, Carpentar",
+    "@authProfessionHint": {
+        "description": "Profession hint text"
+    },
+    "authChooseUsername": "CHOOSE USERNAME",
+    "@authChooseUsername": {
+        "description": "Choose username label"
+    },
+    "authUsernameHint": "@username",
+    "@authUsernameHint": {
+        "description": "Username hint text"
+    },
+    "authMinSixChars": "minimum 6 characters",
+    "@authMinSixChars": {
+        "description": "Minimum 6 characters requirement"
+    },
+    "authNoSpecialChars": "no space, symbol or special character",
+    "@authNoSpecialChars": {
+        "description": "No special characters requirement"
+    },
+    "authContinue": "Continue",
+    "@authContinue": {
+        "description": "Continue button text"
+    },
+    "authUsernameTaken": "Username is already taken.",
+    "@authUsernameTaken": {
+        "description": "Username taken error message"
+    },
+    "authCheckingUsername": "Please wait while we check username availability.",
+    "@authCheckingUsername": {
+        "description": "Checking username availability message"
+    },
+    "authProfilePicture": "Profile Picture",
+    "@authProfilePicture": {
+        "description": "Profile picture page title"
+    },
+    "authSelectImage": "Please select an image.",
+    "@authSelectImage": {
+        "description": "Select image error message"
+    },
+    "authUploadFailed": "Failed to upload image. Please try again.",
+    "@authUploadFailed": {
+        "description": "Upload failed error message"
+    },
+    "authUploadError": "An error occurred while uploading the image.",
+    "@authUploadError": {
+        "description": "Upload error message"
+    },
+    "authTapToSelect": "Tap to select a photo",
+    "@authTapToSelect": {
+        "description": "Tap to select photo text"
+    },
+    "authPasswordMinEightChars": "Password must be at least 8 characters",
+    "@authPasswordMinEightChars": {
+        "description": "Password requirement - 8 characters"
+    },
+    "authPasswordOneNumber": "Must contain at least one number",
+    "@authPasswordOneNumber": {
+        "description": "Password requirement - one number"
+    },
+    "authPasswordOneUppercase": "Must contain at least one uppercase letter",
+    "@authPasswordOneUppercase": {
+        "description": "Password requirement - one uppercase"
+    },
+    "authPasswordOneSpecial": "Must contain at least one special character",
+    "@authPasswordOneSpecial": {
+        "description": "Password requirement - one special character"
+    },
+    "authPasswordOneLowercase": "Must contain at least one lowercase letter",
+    "@authPasswordOneLowercase": {
+        "description": "Password requirement - one lowercase"
+    },
+    "deleteAccountTitle": "Delete Account",
+    "@deleteAccountTitle": {
+        "description": "Title for delete account dialog"
+    },
+    "deleteAccountMessage": "Are you sure you want to delete your account? This action cannot be undone and all your data will be permanently removed.",
+    "@deleteAccountMessage": {
+        "description": "Message for delete account dialog"
+    },
+    "deleteAccountButton": "Delete",
+    "@deleteAccountButton": {
+        "description": "Delete button text"
+    },
+    "deleteAccountLoading": "Deleting your account...",
+    "@deleteAccountLoading": {
+        "description": "Loading message during account deletion"
+    },
+    "deleteAccountSuccess": "Your account has been deleted successfully",
+    "@deleteAccountSuccess": {
+        "description": "Success message after account deletion"
+    },
+    "deleteAccountError": "Failed to delete account. Please try again.",
+    "@deleteAccountError": {
+        "description": "Error message when account deletion fails"
+    }
+}
